@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="es" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Inglés - Saber 11.º | GEC</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@400;500;600;700&family=Roboto:wght@300;400;500;700&display=swap" rel="stylesheet">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        gec: { dark: '#112E45', turquesa: '#54BBAB', naranja: '#F39325', rojo: '#D94D15', gris: '#E5E7EB' }
+                    },
+                    fontFamily: { barlow: ['"Barlow Condensed"', 'sans-serif'], roboto: ['"Roboto"', 'sans-serif'] }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="bg-gray-50 font-roboto text-gray-800 antialiased h-screen flex overflow-hidden">
+
+    <!-- SIDEBAR -->
+    <aside class="bg-gec-dark text-white w-72 flex-shrink-0 hidden md:flex flex-col shadow-2xl overflow-y-auto">
+        <div class="p-6 bg-black bg-opacity-20 sticky top-0 z-10">
+            <div class="flex items-center gap-3">
+                <div class="w-10 h-10 border-2 border-white flex items-center justify-center font-barlow font-bold text-2xl">G</div>
+                <div><span class="font-barlow font-bold text-lg block leading-none">GRUPO EDÚCATE</span><span class="font-barlow text-sm text-gec-turquesa">COLOMBIA</span></div>
+            </div>
+        </div>
+        <nav class="flex-1 py-4">
+            <a href="index.html" class="block px-6 py-3 hover:bg-gray-800 font-barlow text-lg text-gray-300">GENERALIDADES</a>
+            <a href="matematicas.html" class="block px-6 py-3 hover:bg-gray-800 font-barlow text-lg text-gray-300">MATEMÁTICAS</a>
+            <a href="lectura.html" class="block px-6 py-3 hover:bg-gray-800 font-barlow text-lg text-gray-300">LECTURA CRÍTICA</a>
+            <a href="sociales.html" class="block px-6 py-3 hover:bg-gray-800 font-barlow text-lg text-gray-300">SOCIALES Y C.</a>
+            <a href="naturales.html" class="block px-6 py-3 hover:bg-gray-800 font-barlow text-lg text-gray-300">CIENCIAS NATURALES</a>
+            <a href="ingles.html" class="block px-6 py-3 bg-gec-turquesa text-gec-dark font-barlow font-bold text-lg border-r-4 border-gec-naranja">INGLÉS</a>
+            <a href="cuestionarios.html" class="block px-6 py-3 hover:bg-gray-800 font-barlow text-lg text-gray-300">CUESTIONARIOS AUX.</a>
+        </nav>
+    </aside>
+
+    <!-- CONTENIDO -->
+    <main class="flex-1 flex flex-col h-full overflow-y-auto relative bg-white">
+        <!-- Banner Móvil -->
+        <header class="md:hidden bg-gec-dark text-white p-4 flex justify-between items-center shadow sticky top-0 z-20">
+            <span class="font-barlow font-bold text-xl">INGLÉS | GEC</span>
+            <a href="index.html" class="text-sm underline">Volver</a>
+        </header>
+
+        <div class="max-w-5xl mx-auto p-6 md:p-12 space-y-12 w-full">
+
+            <!-- INTRODUCCIÓN -->
+            <section>
+                <div class="flex items-center gap-3 mb-2">
+                    <span class="text-4xl">🇬🇧</span>
+                    <h1 class="font-barlow font-bold text-5xl text-gec-dark uppercase">Inglés</h1>
+                </div>
+                <p class="text-lg text-gray-600 border-l-4 border-gec-turquesa pl-4">
+                    Evalúa la competencia para comunicarse efectivamente en inglés, alineada con el Marco Común Europeo de Referencia (MCER).
+                </p>
+                <div class="mt-6">
+                    <h3 class="font-barlow font-bold text-2xl uppercase mb-4">Niveles de Desempeño</h3>
+                    <div class="flex items-end gap-2 text-white text-center font-bold font-barlow">
+                        <div class="bg-gray-400 w-1/4 py-2 rounded-t-lg h-16 flex items-center justify-center">Pre A1</div>
+                        <div class="bg-gec-naranja w-1/4 py-2 rounded-t-lg h-24 flex items-center justify-center">A1</div>
+                        <div class="bg-gec-turquesa w-1/4 py-2 rounded-t-lg h-32 flex items-center justify-center">A2</div>
+                        <div class="bg-gec-dark w-1/4 py-2 rounded-t-lg h-40 flex items-center justify-center">B1</div>
+                    </div>
+                    <p class="text-xs text-gray-500 mt-2 text-center">La prueba clasifica a los estudiantes en estos cuatro niveles.</p>
+                </div>
+            </section>
+
+            <!-- 1. PARTES DE LA PRUEBA (Detalle Pág 64-66) -->
+            <section class="space-y-8">
+                <h2 class="font-barlow font-bold text-3xl text-gec-dark uppercase border-b pb-2">1. Partes de la Prueba</h2>
+
+                <div class="grid md:grid-cols-2 gap-6">
+                    
+                    <!-- Parte 1 -->
+                    <div class="bg-white p-6 rounded shadow border-l-4 border-gec-turquesa">
+                        <div class="flex justify-between items-center mb-2">
+                            <h3 class="font-barlow font-bold text-xl uppercase text-gec-dark">Parte 1 (11%)</h3>
+                            <span class="text-xs bg-gray-100 px-2 py-1 rounded font-bold">Lexical</span>
+                        </div>
+                        <p class="text-sm text-justify"><strong>Evalúa el conocimiento lexical.</strong> Los evaluados deben comprender una serie de descripciones con el fin de relacionarlas con una lista de palabras. La lista consta de siete palabras (A-G) y cinco descripciones. Sobran dos opciones.</p>
+                    </div>
+
+                    <!-- Parte 2 -->
+                    <div class="bg-white p-6 rounded shadow border-l-4 border-gec-turquesa">
+                        <div class="flex justify-between items-center mb-2">
+                            <h3 class="font-barlow font-bold text-xl uppercase text-gec-dark">Parte 2 (11%)</h3>
+                            <span class="text-xs bg-gray-100 px-2 py-1 rounded font-bold">Pragmático</span>
+                        </div>
+                        <p class="text-sm text-justify"><strong>Indaga por el conocimiento pragmático.</strong> Deben reconocer el propósito comunicativo de un aviso y el lugar donde este puede aparecer. Deben escoger entre tres opciones (A, B o C).</p>
+                    </div>
+
+                    <!-- Parte 3 -->
+                    <div class="bg-white p-6 rounded shadow border-l-4 border-gec-turquesa">
+                        <div class="flex justify-between items-center mb-2">
+                            <h3 class="font-barlow font-bold text-xl uppercase text-gec-dark">Parte 3 (11%)</h3>
+                            <span class="text-xs bg-gray-100 px-2 py-1 rounded font-bold">Comunicativo</span>
+                        </div>
+                        <p class="text-sm text-justify"><strong>Evalúa el conocimiento comunicativo.</strong> Deben elegir la intervención más adecuada de un interlocutor frente a lo dicho por otro, en conversaciones cortas. Tres opciones de respuesta (A, B, C).</p>
+                    </div>
+
+                    <!-- Parte 4 -->
+                    <div class="bg-white p-6 rounded shadow border-l-4 border-gec-turquesa">
+                        <div class="flex justify-between items-center mb-2">
+                            <h3 class="font-barlow font-bold text-xl uppercase text-gec-dark">Parte 4 (18%)</h3>
+                            <span class="text-xs bg-gray-100 px-2 py-1 rounded font-bold">Gramatical</span>
+                        </div>
+                        <p class="text-sm text-justify"><strong>Evalúa el conocimiento gramatical.</strong> Con base en un texto, deben elegir las palabras más adecuadas para completar espacios vacíos. Tres opciones por espacio (A, B, C).</p>
+                    </div>
+
+                    <!-- Parte 5 -->
+                    <div class="bg-white p-6 rounded shadow border-l-4 border-gec-turquesa">
+                        <div class="flex justify-between items-center mb-2">
+                            <h3 class="font-barlow font-bold text-xl uppercase text-gec-dark">Parte 5 (16%)</h3>
+                            <span class="text-xs bg-gray-100 px-2 py-1 rounded font-bold">Lectura Literal</span>
+                        </div>
+                        <p class="text-sm text-justify"><strong>Evalúa la comprensión literal.</strong> Consiste en seleccionar la paráfrasis que permite responder correctamente a una pregunta sobre un texto. Tres opciones (A, B, C).</p>
+                    </div>
+
+                    <!-- Parte 6 -->
+                    <div class="bg-white p-6 rounded shadow border-l-4 border-gec-turquesa">
+                        <div class="flex justify-between items-center mb-2">
+                            <h3 class="font-barlow font-bold text-xl uppercase text-gec-dark">Parte 6 (11%)</h3>
+                            <span class="text-xs bg-gray-100 px-2 py-1 rounded font-bold">Lectura Inferencial</span>
+                        </div>
+                        <p class="text-sm text-justify"><strong>Evalúa la lectura inferencial.</strong> Preguntas sobre la intención del autor y aspectos generales/particulares del texto. Cuatro opciones de respuesta (A, B, C, D).</p>
+                    </div>
+
+                    <!-- Parte 7 -->
+                    <div class="bg-white p-6 rounded shadow border-l-4 border-gec-turquesa md:col-span-2">
+                        <div class="flex justify-between items-center mb-2">
+                            <h3 class="font-barlow font-bold text-xl uppercase text-gec-dark">Parte 7 (22%)</h3>
+                            <span class="text-xs bg-gray-100 px-2 py-1 rounded font-bold">Gramatical y Lexical</span>
+                        </div>
+                        <p class="text-sm text-justify"><strong>Evalúa conocimiento gramatical y lexical.</strong> Completar un texto eligiendo la palabra adecuada para cada espacio. Cuatro opciones de respuesta (A, B, C, D).</p>
+                    </div>
+                </div>
+            </section>
+
+            <!-- FOOTER -->
+            <footer class="mt-12 border-t pt-8 text-center text-gray-500 text-xs pb-12">
+                <p>Solución desarrollada por Mr-Galvis Director de pedagogía. Grupo Edúcate Colombia.</p>
+            </footer>
+
+        </div>
+    </main>
+</body>
+</html>

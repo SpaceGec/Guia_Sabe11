@@ -1,0 +1,295 @@
+<!DOCTYPE html>
+<html lang="es" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Generalidades Saber 11.º | GEC</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@400;500;600;700&family=Roboto:wght@300;400;500;700&display=swap" rel="stylesheet">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        gec: { dark: '#112E45', turquesa: '#54BBAB', naranja: '#F39325', rojo: '#D94D15', gris: '#E5E7EB' }
+                    },
+                    fontFamily: { barlow: ['"Barlow Condensed"', 'sans-serif'], roboto: ['"Roboto"', 'sans-serif'] }
+                }
+            }
+        }
+    </script>
+    <style>
+        .svg-node { cursor: pointer; transition: all 0.3s ease; }
+        .svg-node:hover circle { fill: #F39325; stroke: #112E45; }
+        .svg-node:hover text { fill: #112E45; font-weight: bold; }
+        .info-panel { display: none; animation: fadeIn 0.5s; }
+        .info-panel.active { display: block; }
+        @keyframes fadeIn { from { opacity: 0; transform: translateY(10px); } to { opacity: 1; transform: translateY(0); } }
+    </style>
+</head>
+<body class="bg-gray-50 font-roboto text-gray-800 antialiased h-screen flex overflow-hidden">
+
+    <!-- SIDEBAR (MENÚ FIJO) -->
+    <aside class="bg-gec-dark text-white w-72 flex-shrink-0 hidden md:flex flex-col shadow-2xl overflow-y-auto">
+        <div class="p-6 bg-black bg-opacity-20 sticky top-0 z-10">
+            <div class="flex items-center gap-3">
+                <div class="w-10 h-10 border-2 border-white flex items-center justify-center font-barlow font-bold text-2xl">G</div>
+                <div><span class="font-barlow font-bold text-lg block leading-none">GRUPO EDÚCATE</span><span class="font-barlow text-sm text-gec-turquesa">COLOMBIA</span></div>
+            </div>
+        </div>
+        <nav class="flex-1 py-4">
+            <a href="index.html" class="block px-6 py-3 bg-gec-turquesa text-gec-dark font-barlow font-bold text-lg border-r-4 border-gec-naranja">GENERALIDADES</a>
+            <a href="matematicas.html" class="block px-6 py-3 hover:bg-gray-800 font-barlow text-lg text-gray-300">MATEMÁTICAS</a>
+            <a href="lectura.html" class="block px-6 py-3 hover:bg-gray-800 font-barlow text-lg text-gray-300">LECTURA CRÍTICA</a>
+            <a href="sociales.html" class="block px-6 py-3 hover:bg-gray-800 font-barlow text-lg text-gray-300">SOCIALES Y C.</a>
+            <a href="naturales.html" class="block px-6 py-3 hover:bg-gray-800 font-barlow text-lg text-gray-300">CIENCIAS NATURALES</a>
+            <a href="ingles.html" class="block px-6 py-3 hover:bg-gray-800 font-barlow text-lg text-gray-300">INGLÉS</a>
+            <a href="cuestionarios.html" class="block px-6 py-3 hover:bg-gray-800 font-barlow text-lg text-gray-300">CUESTIONARIOS AUX.</a>
+        </nav>
+    </aside>
+
+    <!-- CONTENIDO PRINCIPAL -->
+    <main class="flex-1 flex flex-col h-full overflow-y-auto relative bg-white">
+        <!-- Banner Móvil -->
+        <header class="md:hidden bg-gec-dark text-white p-4 flex justify-between items-center shadow sticky top-0 z-20">
+            <span class="font-barlow font-bold text-xl">SABER 11.º | GEC</span>
+        </header>
+
+        <div class="max-w-5xl mx-auto p-6 md:p-12 space-y-16 w-full">
+
+            <!-- HEADER PRINCIPAL (LOGO + TÍTULO) -->
+            <section class="text-center py-8 md:py-12 border-b border-gray-100">
+                <!-- Contenedor del Logo -->
+                <div class="flex justify-center mb-8">
+                    <!-- Asegúrate de tener logo.png en la misma carpeta -->
+                    <img src="logo.png" alt="Logo Grupo Edúcate Colombia" class="h-32 md:h-40 object-contain hover:scale-105 transition-transform duration-500">
+                </div>
+                
+                <!-- Título Grande -->
+                <h1 class="font-barlow font-bold text-5xl md:text-7xl text-gec-dark uppercase leading-none tracking-tight mb-4">
+                    Guía de orientación <br>
+                    <span class="text-gec-turquesa">Prueba Saber 11 2026-1</span>
+                </h1>
+                <p class="text-gray-500 text-lg font-roboto max-w-2xl mx-auto">
+                    Plataforma interactiva oficial de Grupo Edúcate Colombia basada en los lineamientos del Icfes.
+                </p>
+            </section>
+
+            <!-- 1. OBJETIVOS (Pág 9) -->
+            <section>
+                <div class="bg-gray-50 border-l-4 border-gec-turquesa p-6 rounded shadow-sm">
+                    <h3 class="font-barlow font-bold text-2xl text-gec-dark mb-4 flex items-center gap-2">
+                        <span class="text-gec-naranja">»</span> OBJETIVOS DE SABER 11.°
+                    </h3>
+                    <p class="text-sm mb-4 italic">De acuerdo con el Decreto 869 de 2010, estos son:</p>
+                    <ul class="list-disc pl-5 space-y-2 text-sm text-justify">
+                        <li>Comprobar el grado de desarrollo de las competencias de los estudiantes que están por finalizar el grado undécimo de la educación media.</li>
+                        <li>Proporcionar elementos al estudiante para la realización de su autoevaluación y el desarrollo de su proyecto de vida.</li>
+                        <li>Proporcionar a las instituciones educativas información pertinente sobre las competencias de los aspirantes a ingresar a programas de educación superior.</li>
+                        <li>Monitorear la calidad de la educación de los establecimientos educativos del país.</li>
+                        <li>Proporcionar información para el establecimiento de indicadores de valor agregado.</li>
+                        <li>Servir como fuente de información para la construcción de indicadores de calidad de la educación.</li>
+                        <li>Proporcionar información a los establecimientos educativos para la autoevaluación y consolidación de sus prácticas pedagógicas.</li>
+                        <li>Ofrecer información que sirva como referente estratégico para el establecimiento de políticas educativas.</li>
+                    </ul>
+                </div>
+            </section>
+
+            <!-- 2. DISCAPACIDAD INTERACTIVA (SVG Pág 15 + Textos 16-18) -->
+            <section>
+                <h2 class="font-barlow font-bold text-3xl text-gec-dark uppercase mb-6 border-b pb-2">Tipos de Discapacidad</h2>
+                <p class="text-sm text-gray-600 mb-6">Interactúa con la gráfica para ver el detalle de cada tipo de discapacidad (Basado en Figura 2, Pág. 15).</p>
+
+                <div class="grid lg:grid-cols-2 gap-8 items-center">
+                    <!-- COLUMNA IZQUIERDA: SVG INTERACTIVO -->
+                    <div class="flex justify-center bg-white p-4 rounded-xl shadow-lg border border-gray-100">
+                        <svg width="400" height="400" viewBox="0 0 500 500">
+                            <!-- Líneas Conectoras -->
+                            <path d="M250 250 L250 100" stroke="#D94D15" stroke-width="4" />
+                            <path d="M250 250 L400 150" stroke="#D94D15" stroke-width="4" />
+                            <path d="M250 250 L450 250" stroke="#D94D15" stroke-width="4" />
+                            <path d="M250 250 L400 350" stroke="#D94D15" stroke-width="4" />
+                            <path d="M250 250 L250 400" stroke="#D94D15" stroke-width="4" />
+                            <path d="M250 250 L100 350" stroke="#D94D15" stroke-width="4" />
+                            <path d="M250 250 L50 250" stroke="#D94D15" stroke-width="4" />
+                            <path d="M250 250 L100 150" stroke="#D94D15" stroke-width="4" />
+
+                            <!-- Centro -->
+                            <circle cx="250" cy="250" r="70" fill="white" stroke="#D94D15" stroke-width="3" />
+                            <text x="250" y="245" text-anchor="middle" font-family="Arial" font-weight="bold" font-size="16" fill="#D94D15">Tipos de</text>
+                            <text x="250" y="265" text-anchor="middle" font-family="Arial" font-weight="bold" font-size="16" fill="#D94D15">discapacidad</text>
+
+                            <!-- Nodos (Botones) -->
+                            <!-- 1. Intelectual -->
+                            <g class="svg-node" onclick="showDisability('intelectual')">
+                                <circle cx="250" cy="80" r="40" fill="#E5E7EB" />
+                                <text x="250" y="85" text-anchor="middle" font-size="10">Intelectual</text>
+                            </g>
+                            <!-- 2. Psicosocial -->
+                            <g class="svg-node" onclick="showDisability('psicosocial')">
+                                <circle cx="400" cy="130" r="40" fill="#E5E7EB" />
+                                <text x="400" y="135" text-anchor="middle" font-size="10">Psicosocial</text>
+                            </g>
+                            <!-- 3. Auditiva (LSC) -->
+                            <g class="svg-node" onclick="showDisability('auditiva-lsc')">
+                                <circle cx="450" cy="250" r="40" fill="#E5E7EB" />
+                                <text x="450" y="245" text-anchor="middle" font-size="9">Auditiva</text>
+                                <text x="450" y="255" text-anchor="middle" font-size="9">(LSC)</text>
+                            </g>
+                             <!-- 4. Auditiva (Castellano) -->
+                             <g class="svg-node" onclick="showDisability('auditiva-cast')">
+                                <circle cx="400" cy="370" r="40" fill="#E5E7EB" />
+                                <text x="400" y="365" text-anchor="middle" font-size="9">Auditiva</text>
+                                <text x="400" y="375" text-anchor="middle" font-size="9">(Castellano)</text>
+                            </g>
+                            <!-- 5. Múltiple -->
+                            <g class="svg-node" onclick="showDisability('multiple')">
+                                <circle cx="250" cy="420" r="40" fill="#E5E7EB" />
+                                <text x="250" y="425" text-anchor="middle" font-size="10">Múltiple</text>
+                            </g>
+                            <!-- 6. Física -->
+                            <g class="svg-node" onclick="showDisability('fisica')">
+                                <circle cx="100" cy="370" r="40" fill="#E5E7EB" />
+                                <text x="100" y="375" text-anchor="middle" font-size="10">Física</text>
+                            </g>
+                            <!-- 7. Sordoceguera -->
+                            <g class="svg-node" onclick="showDisability('sordoceguera')">
+                                <circle cx="50" cy="250" r="40" fill="#E5E7EB" />
+                                <text x="50" y="255" text-anchor="middle" font-size="9">Sordoceguera</text>
+                            </g>
+                            <!-- 8. Visual -->
+                            <g class="svg-node" onclick="showDisability('visual')">
+                                <circle cx="100" cy="130" r="40" fill="#E5E7EB" />
+                                <text x="100" y="135" text-anchor="middle" font-size="10">Visual</text>
+                            </g>
+                        </svg>
+                    </div>
+
+                    <!-- COLUMNA DERECHA: INFORMACIÓN DETALLADA -->
+                    <div class="bg-gec-dark text-white p-6 rounded-lg shadow-xl min-h-[400px]">
+                        <div id="default-msg" class="h-full flex flex-col justify-center items-center text-center opacity-50">
+                            <span class="text-4xl mb-2">👆</span>
+                            <p>Haz clic en un círculo de la gráfica para ver la definición oficial.</p>
+                        </div>
+
+                        <!-- CONTENIDOS OCULTOS -->
+                        <div id="intelectual" class="info-panel">
+                            <h3 class="font-barlow font-bold text-2xl text-gec-turquesa mb-3">1. Discapacidad Intelectual (Cognitiva)</h3>
+                            <p class="text-sm leading-relaxed">Evaluados que presentan deficiencias en las capacidades mentales generales, como el razonamiento, la resolución de problemas, la planificación, el pensamiento abstracto, el juicio, el aprendizaje académico y el aprendizaje de la experiencia. Diagnósticos asociados: Síndrome de Down, Trastorno cognitivo, Retardo mental.</p>
+                        </div>
+
+                        <div id="psicosocial" class="info-panel">
+                            <h3 class="font-barlow font-bold text-2xl text-gec-turquesa mb-3">2. Discapacidad Psicosocial y TEA</h3>
+                            <p class="text-sm leading-relaxed mb-2"><strong>Mental:</strong> Condiciones de salud mental (ansiedad, depresión) que alteran el desarrollo de actividades cotidianas. Ej: Esquizofrenia, Bipolaridad.</p>
+                            <p class="text-sm leading-relaxed"><strong>TEA:</strong> Trastorno del Espectro Autista. Afectación en el desempeño de funciones intelectuales, psicosociales, voz y habla. Ej: Asperger.</p>
+                        </div>
+
+                        <div id="visual" class="info-panel">
+                            <h3 class="font-barlow font-bold text-2xl text-gec-turquesa mb-3">4 y 5. Discapacidad Visual</h3>
+                            <p class="text-sm leading-relaxed mb-2"><strong>Ceguera:</strong> Alteraciones permanentes para percibir la luz, forma, tamaño y color.</p>
+                            <p class="text-sm leading-relaxed"><strong>Baja visión irreversible:</strong> Dificultades para distinguir formas y colores a pesar de usar lentes o cirugías. <br><em class="text-xs text-gray-400">Nota: Quienes usan gafas y ven bien NO se reportan aquí.</em></p>
+                        </div>
+
+                        <div id="auditiva-lsc" class="info-panel">
+                            <h3 class="font-barlow font-bold text-2xl text-gec-turquesa mb-3">6. Auditiva - Usuario LSC</h3>
+                            <p class="text-sm leading-relaxed">Evaluados con pérdida auditiva permanente que usan la <strong>Lengua de Señas Colombiana (LSC)</strong>. Habitualmente trabajan con intérpretes o modelos lingüísticos.</p>
+                        </div>
+
+                        <div id="auditiva-cast" class="info-panel">
+                            <h3 class="font-barlow font-bold text-2xl text-gec-turquesa mb-3">7. Auditiva - Usuario Castellano</h3>
+                            <p class="text-sm leading-relaxed">Evaluados con pérdida auditiva permanente (hipoacusia) que usan el castellano oral o escrito. Suelen requerir audífonos.</p>
+                        </div>
+
+                        <div id="sordoceguera" class="info-panel">
+                            <h3 class="font-barlow font-bold text-2xl text-gec-turquesa mb-3">8. Sordoceguera</h3>
+                            <p class="text-sm leading-relaxed">Combinación de deficiencias visuales y auditivas que genera dificultades en la comunicación, orientación espacial y acceso a la información.</p>
+                        </div>
+
+                        <div id="fisica" class="info-panel">
+                            <h3 class="font-barlow font-bold text-2xl text-gec-turquesa mb-3">9. Discapacidad Física</h3>
+                            <p class="text-sm leading-relaxed">Deficiencias corporales permanentes que dificultan la movilidad. Incluye: Parálisis cerebral, Cuadriplejia, Distrofia muscular, Lesión neuromuscular.</p>
+                        </div>
+
+                        <div id="multiple" class="info-panel">
+                            <h3 class="font-barlow font-bold text-2xl text-gec-turquesa mb-3">10. Discapacidad Múltiple</h3>
+                            <p class="text-sm leading-relaxed">Presentan dos o más deficiencias permanentes de orden físico, sensorial, mental o intelectual que actúan de manera asociada.</p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- 3. TIPOS DE PREGUNTA Y MATERIALES (Pág 27) -->
+            <section class="grid md:grid-cols-2 gap-8">
+                <!-- Tipos de Pregunta -->
+                <div>
+                    <h2 class="font-barlow font-bold text-2xl text-gec-dark uppercase mb-4 border-b pb-2">D. Tipos de Pregunta</h2>
+                    <div class="bg-white p-6 rounded shadow border-l-4 border-gec-naranja">
+                        <p class="text-sm text-justify">
+                            El examen consta de <strong>preguntas de selección múltiple con única respuesta</strong>.
+                        </p>
+                        <ul class="mt-4 space-y-2 text-sm">
+                            <li class="flex items-start gap-2">
+                                <span class="text-gec-naranja font-bold">1.</span>
+                                <span><strong>Enunciado:</strong> Presenta una situación, figura, texto, etcétera.</span>
+                            </li>
+                            <li class="flex items-start gap-2">
+                                <span class="text-gec-naranja font-bold">2.</span>
+                                <span><strong>Tarea de evaluación:</strong> Aquello que se le pide al estudiante realizar.</span>
+                            </li>
+                            <li class="flex items-start gap-2">
+                                <span class="text-gec-naranja font-bold">3.</span>
+                                <span><strong>Opciones de respuesta:</strong> Varias opciones, de las cuales solo una es correcta.</span>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Materiales -->
+                <div>
+                    <h2 class="font-barlow font-bold text-2xl text-gec-dark uppercase mb-4 border-b pb-2">E. Materiales del Examen</h2>
+                    <div class="space-y-4">
+                        <div class="flex items-center gap-4 bg-white p-4 rounded shadow hover:shadow-md transition">
+                            <div class="w-12 h-12 bg-gec-dark rounded-full flex items-center justify-center text-white text-xl">📄</div>
+                            <div>
+                                <h4 class="font-bold font-barlow text-lg">Cuadernillo</h4>
+                                <p class="text-xs text-gray-500">Contiene las preguntas de las pruebas y el cuestionario socioeconómico.</p>
+                            </div>
+                        </div>
+                        <div class="flex items-center gap-4 bg-white p-4 rounded shadow hover:shadow-md transition">
+                            <div class="w-12 h-12 bg-gec-turquesa rounded-full flex items-center justify-center text-white text-xl">📝</div>
+                            <div>
+                                <h4 class="font-bold font-barlow text-lg">Hoja de Respuestas</h4>
+                                <p class="text-xs text-gray-500">Donde se marcan las opciones. Se debe rellenar completamente el círculo.</p>
+                            </div>
+                        </div>
+                        <div class="flex items-center gap-4 bg-white p-4 rounded shadow hover:shadow-md transition">
+                            <div class="w-12 h-12 bg-gray-400 rounded-full flex items-center justify-center text-white text-xl">🗒️</div>
+                            <div>
+                                <h4 class="font-bold font-barlow text-lg">Hoja de Operaciones</h4>
+                                <p class="text-xs text-gray-500">Hoja blanca para efectuar procedimientos. No se califica, pero debe devolverse.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+             <!-- FOOTER -->
+             <footer class="mt-12 border-t pt-8 text-center text-gray-500 text-xs pb-12">
+                <p>Solución desarrollada por Mr-Galvis Director de pedagogía. Grupo Edúcate Colombia.</p>
+            </footer>
+        </div>
+    </main>
+
+    <script>
+        function showDisability(id) {
+            // Ocultar mensaje por defecto
+            document.getElementById('default-msg').style.display = 'none';
+            // Ocultar todos los paneles
+            document.querySelectorAll('.info-panel').forEach(panel => panel.classList.remove('active'));
+            // Mostrar el seleccionado
+            const selected = document.getElementById(id);
+            if(selected) selected.classList.add('active');
+        }
+    </script>
+</body>
+</html>

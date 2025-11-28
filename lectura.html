@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="es" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lectura Crítica - Saber 11.º | GEC</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@400;500;600;700&family=Roboto:wght@300;400;500;700&display=swap" rel="stylesheet">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        gec: { dark: '#112E45', turquesa: '#54BBAB', naranja: '#F39325', rojo: '#D94D15', gris: '#E5E7EB' }
+                    },
+                    fontFamily: { barlow: ['"Barlow Condensed"', 'sans-serif'], roboto: ['"Roboto"', 'sans-serif'] }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="bg-gray-50 font-roboto text-gray-800 antialiased h-screen flex overflow-hidden">
+
+    <!-- SIDEBAR -->
+    <aside class="bg-gec-dark text-white w-72 flex-shrink-0 hidden md:flex flex-col shadow-2xl overflow-y-auto">
+        <div class="p-6 bg-black bg-opacity-20 sticky top-0 z-10">
+            <div class="flex items-center gap-3">
+                <div class="w-10 h-10 border-2 border-white flex items-center justify-center font-barlow font-bold text-2xl">G</div>
+                <div><span class="font-barlow font-bold text-lg block leading-none">GRUPO EDÚCATE</span><span class="font-barlow text-sm text-gec-turquesa">COLOMBIA</span></div>
+            </div>
+        </div>
+        <nav class="flex-1 py-4">
+            <a href="index.html" class="block px-6 py-3 hover:bg-gray-800 font-barlow text-lg text-gray-300">GENERALIDADES</a>
+            <a href="matematicas.html" class="block px-6 py-3 hover:bg-gray-800 font-barlow text-lg text-gray-300">MATEMÁTICAS</a>
+            <a href="lectura.html" class="block px-6 py-3 bg-gec-turquesa text-gec-dark font-barlow font-bold text-lg border-r-4 border-gec-naranja">LECTURA CRÍTICA</a>
+            <a href="sociales.html" class="block px-6 py-3 hover:bg-gray-800 font-barlow text-lg text-gray-300">SOCIALES Y C.</a>
+            <a href="naturales.html" class="block px-6 py-3 hover:bg-gray-800 font-barlow text-lg text-gray-300">CIENCIAS NATURALES</a>
+            <a href="ingles.html" class="block px-6 py-3 hover:bg-gray-800 font-barlow text-lg text-gray-300">INGLÉS</a>
+            <a href="cuestionarios.html" class="block px-6 py-3 hover:bg-gray-800 font-barlow text-lg text-gray-300">CUESTIONARIOS AUX.</a>
+        </nav>
+    </aside>
+
+    <!-- CONTENIDO -->
+    <main class="flex-1 flex flex-col h-full overflow-y-auto relative bg-white">
+        <!-- Banner Móvil -->
+        <header class="md:hidden bg-gec-dark text-white p-4 flex justify-between items-center shadow sticky top-0 z-20">
+            <span class="font-barlow font-bold text-xl">LECTURA CRÍTICA | GEC</span>
+            <a href="index.html" class="text-sm underline">Volver</a>
+        </header>
+
+        <div class="max-w-5xl mx-auto p-6 md:p-12 space-y-12 w-full">
+
+            <!-- INTRODUCCIÓN -->
+            <section>
+                <div class="flex items-center gap-3 mb-2">
+                    <span class="text-4xl">📖</span>
+                    <h1 class="font-barlow font-bold text-5xl text-gec-dark uppercase">Lectura Crítica</h1>
+                </div>
+                <p class="text-lg text-gray-600 border-l-4 border-gec-naranja pl-4">
+                    Esta prueba evalúa las habilidades de entender, interpretar y evaluar textos que pueden encontrarse tanto en la vida cotidiana como en ámbitos académicos no especializados.
+                </p>
+            </section>
+
+            <!-- 1. COMPETENCIAS Y EVIDENCIAS (Tablas 18, 19, 20) -->
+            <section class="space-y-8">
+                <h2 class="font-barlow font-bold text-3xl text-gec-dark uppercase border-b pb-2">1. Competencias, Afirmaciones y Evidencias</h2>
+
+                <!-- Competencia 1 -->
+                <div class="bg-white rounded-lg shadow-lg border border-gray-200 overflow-hidden">
+                    <div class="bg-gec-dark text-white p-4 flex justify-between items-center">
+                        <h3 class="font-barlow font-bold text-xl uppercase">A. Identificar y ubicar información local</h3>
+                        <span class="bg-gec-turquesa text-gec-dark text-xs font-bold px-2 py-1 rounded">25%</span>
+                    </div>
+                    <div class="p-0">
+                        <table class="w-full text-sm">
+                            <thead class="bg-gray-100 text-gec-dark font-bold uppercase">
+                                <tr>
+                                    <th class="p-4 text-left w-1/3 border-r">Afirmación</th>
+                                    <th class="p-4 text-left w-2/3">Evidencias</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr class="border-t">
+                                    <td class="p-4 border-r align-top font-medium">
+                                        1. Identifica y entiende los contenidos locales que conforman un texto.
+                                    </td>
+                                    <td class="p-4 align-top">
+                                        <ul class="list-disc pl-5 space-y-2">
+                                            <li><strong>1.1</strong> Entiende el significado de los elementos locales que constituyen un texto.</li>
+                                            <li><strong>1.2</strong> Identifica los eventos narrados de manera explícita en un texto (literario, descriptivo, caricatura o cómic) y los personajes involucrados (si los hay).</li>
+                                        </ul>
+                                    </td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+
+                <!-- Competencia 2 -->
+                <div class="bg-white rounded-lg shadow-lg border border-gray-200 overflow-hidden">
+                    <div class="bg-gec-dark text-white p-4 flex justify-between items-center">
+                        <h3 class="font-barlow font-bold text-xl uppercase">B. Relacionar e interpretar información</h3>
+                        <span class="bg-gec-turquesa text-gec-dark text-xs font-bold px-2 py-1 rounded">42%</span>
+                    </div>
+                    <div class="p-0">
+                        <table class="w-full text-sm">
+                            <thead class="bg-gray-100 text-gec-dark font-bold uppercase">
+                                <tr>
+                                    <th class="p-4 text-left w-1/3 border-r">Afirmación</th>
+                                    <th class="p-4 text-left w-2/3">Evidencias</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr class="border-t">
+                                    <td class="p-4 border-r align-top font-medium">
+                                        2. Comprende cómo se articulan las partes de un texto para darle un sentido global.
+                                    </td>
+                                    <td class="p-4 align-top">
+                                        <ul class="list-disc pl-5 space-y-2">
+                                            <li><strong>2.1</strong> Comprende la estructura formal de un texto y la función de sus partes.</li>
+                                            <li><strong>2.2</strong> Identifica y caracteriza las diferentes voces o situaciones presentes en un texto.</li>
+                                            <li><strong>2.3</strong> Comprende las relaciones entre diferentes partes o enunciados de un texto.</li>
+                                            <li><strong>2.4</strong> Identifica y caracteriza las ideas o afirmaciones presentes en un texto informativo.</li>
+                                            <li><strong>2.5</strong> Identifica el tipo de relación existente entre diferentes elementos de un texto (discontinuo).</li>
+                                        </ul>
+                                    </td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+
+                <!-- Competencia 3 -->
+                <div class="bg-white rounded-lg shadow-lg border border-gray-200 overflow-hidden">
+                    <div class="bg-gec-dark text-white p-4 flex justify-between items-center">
+                        <h3 class="font-barlow font-bold text-xl uppercase">C. Evaluar y reflexionar</h3>
+                        <span class="bg-gec-turquesa text-gec-dark text-xs font-bold px-2 py-1 rounded">33%</span>
+                    </div>
+                    <div class="p-0">
+                        <table class="w-full text-sm">
+                            <thead class="bg-gray-100 text-gec-dark font-bold uppercase">
+                                <tr>
+                                    <th class="p-4 text-left w-1/3 border-r">Afirmación</th>
+                                    <th class="p-4 text-left w-2/3">Evidencias</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr class="border-t">
+                                    <td class="p-4 border-r align-top font-medium">
+                                        3. Reflexiona a partir de un texto y evalúa su contenido.
+                                    </td>
+                                    <td class="p-4 align-top">
+                                        <ul class="list-disc pl-5 space-y-2">
+                                            <li><strong>3.1</strong> Establece la validez e implicaciones de un enunciado de un texto (argumentativo o expositivo).</li>
+                                            <li><strong>3.2</strong> Establece relaciones entre un texto y otros textos o enunciados.</li>
+                                            <li><strong>3.3</strong> Reconoce contenidos valorativos presentes en un texto.</li>
+                                            <li><strong>3.4</strong> Reconoce las estrategias discursivas en un texto.</li>
+                                            <li><strong>3.5</strong> Contextualiza adecuadamente un texto o la información contenida en este.</li>
+                                        </ul>
+                                    </td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+            </section>
+
+            <!-- 2. TIPOS DE TEXTOS (Tabla 21 y 22) -->
+            <section>
+                <h2 class="font-barlow font-bold text-3xl text-gec-dark uppercase mb-6 border-b pb-2">2. Tipos de textos utilizados</h2>
+                
+                <!-- Tabla 21 -->
+                <div class="mb-8">
+                    <h4 class="font-bold text-lg mb-2">Clasificación de Textos</h4>
+                    <div class="bg-white rounded shadow overflow-hidden">
+                        <table class="w-full text-sm">
+                            <thead class="bg-gec-naranja text-white font-bold uppercase">
+                                <tr>
+                                    <th class="p-3 text-left">Formato</th>
+                                    <th class="p-3 text-left">Literarios</th>
+                                    <th class="p-3 text-left">Informativos <br><span class="text-xs font-normal normal-case">(descriptivos, expositivos, argumentativos)</span></th>
+                                </tr>
+                            </thead>
+                            <tbody class="divide-y divide-gray-200">
+                                <tr>
+                                    <td class="p-3 font-bold bg-gray-50">Continuos</td>
+                                    <td class="p-3">Novela, cuento, poesía, canción, dramaturgia.</td>
+                                    <td class="p-3">Ensayo, columna de opinión, crónica.</td>
+                                </tr>
+                                <tr>
+                                    <td class="p-3 font-bold bg-gray-50">Discontinuos</td>
+                                    <td class="p-3">Caricatura, cómic.</td>
+                                    <td class="p-3">Etiqueta, infografía, tabla, diagrama, aviso publicitario, manual, reglamento.</td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+
+                <!-- Tabla 22 -->
+                <div>
+                    <h4 class="font-bold text-lg mb-2">Distribución de Preguntas por Tipo de Texto</h4>
+                    <div class="bg-white rounded shadow overflow-hidden max-w-lg">
+                        <table class="w-full text-sm">
+                            <thead class="bg-gray-100 font-bold uppercase">
+                                <tr>
+                                    <th class="p-3 text-left">Tipo</th>
+                                    <th class="p-3 text-left">Tipo de texto</th>
+                                    <th class="p-3 text-right">Porcentaje</th>
+                                </tr>
+                            </thead>
+                            <tbody class="divide-y divide-gray-200">
+                                <tr>
+                                    <td class="p-3 font-bold text-gec-dark" rowspan="3">Continuos</td>
+                                    <td class="p-3">Literario</td>
+                                    <td class="p-3 text-right">24 %</td>
+                                </tr>
+                                <tr>
+                                    <td class="p-3">Informativo filosófico</td>
+                                    <td class="p-3 text-right">30 %</td>
+                                </tr>
+                                <tr>
+                                    <td class="p-3">Informativo no filosófico</td>
+                                    <td class="p-3 text-right">30 %</td>
+                                </tr>
+                                <tr>
+                                    <td class="p-3 font-bold text-gec-dark bg-gray-50" rowspan="2">Discontinuos</td>
+                                    <td class="p-3 bg-gray-50">Literario</td>
+                                    <td class="p-3 text-right bg-gray-50">8 %</td>
+                                </tr>
+                                <tr>
+                                    <td class="p-3 bg-gray-50">Informativo</td>
+                                    <td class="p-3 text-right bg-gray-50">8 %</td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+            </section>
+
+            <!-- FOOTER -->
+            <footer class="mt-12 border-t pt-8 text-center text-gray-500 text-xs pb-12">
+                <p>Solución desarrollada por Mr-Galvis Director de pedagogía. Grupo Edúcate Colombia.</p>
+            </footer>
+
+        </div>
+    </main>
+</body>
+</html>

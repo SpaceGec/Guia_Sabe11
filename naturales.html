@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html lang="es" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ciencias Naturales - Saber 11.º | GEC</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@400;500;600;700&family=Roboto:wght@300;400;500;700&display=swap" rel="stylesheet">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        gec: { dark: '#112E45', turquesa: '#54BBAB', naranja: '#F39325', rojo: '#D94D15', gris: '#E5E7EB', verde: '#65A30D' }
+                    },
+                    fontFamily: { barlow: ['"Barlow Condensed"', 'sans-serif'], roboto: ['"Roboto"', 'sans-serif'] }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="bg-gray-50 font-roboto text-gray-800 antialiased h-screen flex overflow-hidden">
+
+    <!-- SIDEBAR -->
+    <aside class="bg-gec-dark text-white w-72 flex-shrink-0 hidden md:flex flex-col shadow-2xl overflow-y-auto">
+        <div class="p-6 bg-black bg-opacity-20 sticky top-0 z-10">
+            <div class="flex items-center gap-3">
+                <div class="w-10 h-10 border-2 border-white flex items-center justify-center font-barlow font-bold text-2xl">G</div>
+                <div><span class="font-barlow font-bold text-lg block leading-none">GRUPO EDÚCATE</span><span class="font-barlow text-sm text-gec-turquesa">COLOMBIA</span></div>
+            </div>
+        </div>
+        <nav class="flex-1 py-4">
+            <a href="index.html" class="block px-6 py-3 hover:bg-gray-800 font-barlow text-lg text-gray-300">GENERALIDADES</a>
+            <a href="matematicas.html" class="block px-6 py-3 hover:bg-gray-800 font-barlow text-lg text-gray-300">MATEMÁTICAS</a>
+            <a href="lectura.html" class="block px-6 py-3 hover:bg-gray-800 font-barlow text-lg text-gray-300">LECTURA CRÍTICA</a>
+            <a href="sociales.html" class="block px-6 py-3 hover:bg-gray-800 font-barlow text-lg text-gray-300">SOCIALES Y C.</a>
+            <a href="naturales.html" class="block px-6 py-3 bg-gec-turquesa text-gec-dark font-barlow font-bold text-lg border-r-4 border-gec-naranja">CIENCIAS NATURALES</a>
+            <a href="ingles.html" class="block px-6 py-3 hover:bg-gray-800 font-barlow text-lg text-gray-300">INGLÉS</a>
+            <a href="cuestionarios.html" class="block px-6 py-3 hover:bg-gray-800 font-barlow text-lg text-gray-300">CUESTIONARIOS AUX.</a>
+        </nav>
+    </aside>
+
+    <!-- CONTENIDO -->
+    <main class="flex-1 flex flex-col h-full overflow-y-auto relative bg-white">
+        <!-- Banner Móvil -->
+        <header class="md:hidden bg-gec-dark text-white p-4 flex justify-between items-center shadow sticky top-0 z-20">
+            <span class="font-barlow font-bold text-xl">CIENCIAS NATURALES | GEC</span>
+            <a href="index.html" class="text-sm underline">Volver</a>
+        </header>
+
+        <div class="max-w-5xl mx-auto p-6 md:p-12 space-y-12 w-full">
+
+            <!-- INTRODUCCIÓN -->
+            <section>
+                <div class="flex items-center gap-3 mb-2">
+                    <span class="text-4xl">🧬</span>
+                    <h1 class="font-barlow font-bold text-5xl text-gec-dark uppercase">Ciencias Naturales</h1>
+                </div>
+                <p class="text-lg text-gray-600 border-l-4 border-gec-verde pl-4">
+                    Evalúa la capacidad de comprender y usar nociones, conceptos y teorías de las ciencias naturales en la solución de problemas. Involucra la explicación de fenómenos, el uso del conocimiento científico y la indagación.
+                </p>
+            </section>
+
+            <!-- 1. COMPETENCIAS (Tablas Masivas 28, 29, 30) -->
+            <section class="space-y-12">
+                <h2 class="font-barlow font-bold text-3xl text-gec-dark uppercase border-b pb-2">1. Competencias, Afirmaciones y Evidencias</h2>
+
+                <!-- Competencia 1: Explicación de fenómenos -->
+                <div class="bg-white rounded-lg shadow-lg border border-gray-200 overflow-hidden">
+                    <div class="bg-gec-dark text-white p-4">
+                        <h3 class="font-barlow font-bold text-xl uppercase">A. Explicación de fenómenos</h3>
+                        <p class="text-sm opacity-80">Capacidad de construir explicaciones y comprender argumentos y modelos que den razón de fenómenos.</p>
+                    </div>
+                    <div class="p-0 overflow-x-auto">
+                        <table class="w-full text-sm">
+                            <thead class="bg-gray-100 text-gec-dark font-bold uppercase">
+                                <tr><th class="p-4 text-left w-1/3 border-r">Afirmaciones</th><th class="p-4 text-left w-2/3">Evidencias</th></tr>
+                            </thead>
+                            <tbody class="divide-y divide-gray-200">
+                                <tr>
+                                    <td class="p-4 border-r align-top font-medium">1. Analiza el potencial del uso de recursos naturales o artefactos y sus efectos sobre el entorno y la salud...</td>
+                                    <td class="p-4 align-top"><ul class="list-disc pl-5 space-y-1">
+                                        <li><strong>1.1</strong> Explica algunos principios para mantener la salud individual y la pública basado en principios biológicos, químicos y físicos.</li>
+                                        <li><strong>1.2</strong> Explica cómo la explotación de un recurso o el uso de una tecnología tiene efectos positivos o negativos en las personas y en el entorno.</li>
+                                        <li><strong>1.3</strong> Explica el uso correcto y seguro de una tecnología o artefacto en un contexto específico.</li>
+                                    </ul></td>
+                                </tr>
+                                <tr>
+                                    <td class="p-4 border-r align-top font-medium">2. Explica cómo ocurren algunos fenómenos de la naturaleza basado en observaciones, patrones y conceptos...</td>
+                                    <td class="p-4 align-top"><ul class="list-disc pl-5 space-y-1">
+                                        <li><strong>2.1</strong> Da las razones por las cuales una reacción describe un fenómeno y justifica las relaciones cuantitativas existentes (masa y carga).</li>
+                                        <li><strong>2.2</strong> Reconoce razones por las cuales la materia se puede diferenciar (estructura y propiedades) y justifica diferencias entre elementos, compuestos y mezclas.</li>
+                                        <li><strong>2.3</strong> Reconoce los atributos que definen ciertos procesos fisicoquímicos simples (separación de mezclas, solubilidad, gases ideales, cambios de fase).</li>
+                                        <li><strong>2.4</strong> Elabora explicaciones al relacionar las variables de estado que describen un sistema electrónico (circuitos).</li>
+                                        <li><strong>2.5</strong> Elabora explicaciones al relacionar variables de estado (cinemática y dinámica newtoniana).</li>
+                                        <li><strong>2.6</strong> Elabora explicaciones al relacionar variables de estado (termodinámica).</li>
+                                        <li><strong>2.7</strong> Elabora explicaciones al relacionar variables de estado (ondas).</li>
+                                        <li><strong>2.8</strong> Analiza aspectos de los ecosistemas y da razón de cómo funcionan (interrelaciones bióticas/abióticas).</li>
+                                        <li><strong>2.9</strong> Analiza la dinámica interna de los organismos y da razón de cómo funcionan sus componentes para mantener la vida.</li>
+                                    </ul></td>
+                                </tr>
+                                <tr>
+                                    <td class="p-4 border-r align-top font-medium">3. Modela fenómenos de la naturaleza basado en el análisis de variables, la relación entre dos o más conceptos...</td>
+                                    <td class="p-4 align-top"><ul class="list-disc pl-5 space-y-1">
+                                        <li><strong>3.1</strong> Usa modelos físicos basados en dinámica clásica para comprender un fenómeno particular.</li>
+                                        <li><strong>3.2</strong> Identifica y usa modelos químicos para comprender fenómenos particulares.</li>
+                                        <li><strong>3.3</strong> Analiza y usa modelos biológicos para comprender la dinámica de lo vivo y el entorno.</li>
+                                    </ul></td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+
+                <!-- Competencia 2: Uso comprensivo -->
+                <div class="bg-white rounded-lg shadow-lg border border-gray-200 overflow-hidden">
+                    <div class="bg-gec-dark text-white p-4">
+                        <h3 class="font-barlow font-bold text-xl uppercase">B. Uso comprensivo del conocimiento científico</h3>
+                        <p class="text-sm opacity-80">Comprender y usar nociones, conceptos y teorías en la solución de problemas.</p>
+                    </div>
+                    <div class="p-0 overflow-x-auto">
+                        <table class="w-full text-sm">
+                            <thead class="bg-gray-100 text-gec-dark font-bold uppercase">
+                                <tr><th class="p-4 text-left w-1/3 border-r">Afirmaciones</th><th class="p-4 text-left w-2/3">Evidencias</th></tr>
+                            </thead>
+                            <tbody class="divide-y divide-gray-200">
+                                <tr>
+                                    <td class="p-4 border-r align-top font-medium">4. Asocia fenómenos naturales con conceptos propios del conocimiento científico.</td>
+                                    <td class="p-4 align-top"><ul class="list-disc pl-5 space-y-1">
+                                        <li><strong>4.1</strong> Relaciona componentes de un circuito en serie y paralelo.</li>
+                                        <li><strong>4.2</strong> Relaciona factores que determinan la dinámica de un sistema o fenómeno (física).</li>
+                                        <li><strong>4.3</strong> Relaciona tipos de energía presentes en un objeto.</li>
+                                        <li><strong>4.4</strong> Establece relaciones entre fenómenos biológicos para comprender la dinámica de lo vivo.</li>
+                                        <li><strong>4.5</strong> Establece relaciones entre fenómenos biológicos para comprender su entorno.</li>
+                                        <li><strong>4.6</strong> Diferencia distintos tipos de reacciones químicas y realiza cálculos (masa y carga).</li>
+                                        <li><strong>4.7</strong> Establece relaciones entre conceptos fisicoquímicos simples con distintos fenómenos.</li>
+                                        <li><strong>4.8</strong> Establece relaciones entre las propiedades y estructura de la materia con la formación de iones y moléculas.</li>
+                                    </ul></td>
+                                </tr>
+                                <tr>
+                                    <td class="p-4 border-r align-top font-medium">5. Identifica las características de algunos fenómenos de la naturaleza basado en el análisis de información...</td>
+                                    <td class="p-4 align-top"><ul class="list-disc pl-5 space-y-1">
+                                        <li><strong>5.1</strong> Identifica características fundamentales de las ondas.</li>
+                                        <li><strong>5.2</strong> Identifica formas de energía y transformaciones.</li>
+                                        <li><strong>5.3</strong> Identifica tipos de fuerzas.</li>
+                                        <li><strong>5.4</strong> Identifica características de procesos en ecosistemas.</li>
+                                        <li><strong>5.5</strong> Identifica características de procesos en organismos.</li>
+                                        <li><strong>5.6</strong> Identifica propiedades y estructura de la materia (elementos, compuestos, mezclas).</li>
+                                        <li><strong>5.7</strong> Reconoce posibles cambios en el entorno por explotación de recursos o tecnología.</li>
+                                    </ul></td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+
+                <!-- Competencia 3: Indagación -->
+                <div class="bg-white rounded-lg shadow-lg border border-gray-200 overflow-hidden">
+                    <div class="bg-gec-dark text-white p-4">
+                        <h3 class="font-barlow font-bold text-xl uppercase">C. Indagación</h3>
+                        <p class="text-sm opacity-80">Capacidad para comprender que a partir de la investigación científica se construyen explicaciones.</p>
+                    </div>
+                    <div class="p-0 overflow-x-auto">
+                        <table class="w-full text-sm">
+                            <thead class="bg-gray-100 text-gec-dark font-bold uppercase">
+                                <tr><th class="p-4 text-left w-1/3 border-r">Afirmaciones</th><th class="p-4 text-left w-2/3">Evidencias</th></tr>
+                            </thead>
+                            <tbody class="divide-y divide-gray-200">
+                                <tr>
+                                    <td class="p-4 border-r align-top font-medium">6. Comprende que a partir de la investigación científica se construyen explicaciones sobre el mundo natural.</td>
+                                    <td class="p-4 align-top"><ul class="list-disc pl-5 space-y-1">
+                                        <li><strong>6.1</strong> Analiza qué tipo de pregunta puede ser contestada a partir de una investigación científica.</li>
+                                        <li><strong>6.2</strong> Reconoce la importancia de la evidencia para comprender fenómenos.</li>
+                                    </ul></td>
+                                </tr>
+                                <tr>
+                                    <td class="p-4 border-r align-top font-medium">7. Deriva conclusiones para algunos fenómenos de la naturaleza, basándose en conocimientos científicos y evidencia.</td>
+                                    <td class="p-4 align-top"><ul class="list-disc pl-5 space-y-1">
+                                        <li><strong>7.1</strong> Comunica de forma apropiada el proceso y resultados de investigación.</li>
+                                        <li><strong>7.2</strong> Determina si los resultados son suficientes y pertinentes para sacar conclusiones.</li>
+                                        <li><strong>7.3</strong> Elabora conclusiones a partir de evidencias.</li>
+                                        <li><strong>7.4</strong> Hace predicciones basado en patrones y regularidades.</li>
+                                    </ul></td>
+                                </tr>
+                                <tr>
+                                    <td class="p-4 border-r align-top font-medium">8. Observa y relaciona patrones en los datos para evaluar las predicciones.</td>
+                                    <td class="p-4 align-top"><ul class="list-disc pl-5 space-y-1">
+                                        <li><strong>8.1</strong> Interpreta y analiza datos representados en texto, gráficas, dibujos, diagramas o tablas.</li>
+                                        <li><strong>8.2</strong> Representa datos en gráficas y tablas.</li>
+                                    </ul></td>
+                                </tr>
+                                <tr>
+                                    <td class="p-4 border-r align-top font-medium">9. Utiliza algunas habilidades de pensamiento y de procedimiento para evaluar predicciones.</td>
+                                    <td class="p-4 align-top"><ul class="list-disc pl-5 space-y-1">
+                                        <li><strong>9.1</strong> Da posibles explicaciones de eventos consistentes con conceptos de la ciencia.</li>
+                                        <li><strong>9.2</strong> Diseña experimentos para dar respuesta a sus preguntas.</li>
+                                        <li><strong>9.3</strong> Elige y utiliza instrumentos adecuados para reunir datos.</li>
+                                        <li><strong>9.4</strong> Reconoce la necesidad de registrar y clasificar información.</li>
+                                        <li><strong>9.5</strong> Usa información adicional para evaluar una predicción.</li>
+                                    </ul></td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+            </section>
+
+            <!-- 2. COMPONENTES (Pag 61) -->
+            <section>
+                <h2 class="font-barlow font-bold text-3xl text-gec-dark uppercase mb-6 border-b pb-2">2. Componentes Evaluados</h2>
+                <div class="grid md:grid-cols-2 gap-6">
+                    <div class="border rounded p-4 hover:shadow">
+                        <h4 class="font-bold text-gec-verde uppercase mb-2">a. Componente Biológico</h4>
+                        <p class="text-sm text-justify">Homeostasis en los seres vivos, la herencia y la reproducción, las relaciones ecológicas, la evolución y transformación de la vida en el planeta, la conservación de la energía.</p>
+                    </div>
+                    <div class="border rounded p-4 hover:shadow">
+                        <h4 class="font-bold text-gec-verde uppercase mb-2">b. Componente Físico</h4>
+                        <p class="text-sm text-justify">Cinemática, dinámica, electromagnetismo, energía mecánica, ondas, energía térmica, campo gravitacional, transformación y conservación de la energía.</p>
+                    </div>
+                    <div class="border rounded p-4 hover:shadow">
+                        <h4 class="font-bold text-gec-verde uppercase mb-2">c. Componente Químico</h4>
+                        <p class="text-sm text-justify">Cambios químicos, el átomo, tipos de enlaces, propiedades de la materia, estequiometría, separación de mezclas, solubilidad, gases ideales, transformación y conservación de la energía.</p>
+                    </div>
+                    <div class="border rounded p-4 hover:shadow bg-gray-50">
+                        <h4 class="font-bold text-gec-verde uppercase mb-2">d. Ciencia, Tecnología y Sociedad (CTS)</h4>
+                        <p class="text-sm text-justify">Temáticas interdisciplinares globales (deforestación, efecto invernadero, transgénicos) y locales (tratamiento de basuras, explotación de recursos). No requiere conocimiento previo específico, sino análisis crítico.</p>
+                    </div>
+                </div>
+            </section>
+
+            <!-- 3. DISTRIBUCIÓN (Tabla 31) -->
+            <section>
+                <h2 class="font-barlow font-bold text-3xl text-gec-dark uppercase mb-6 border-b pb-2">3. Distribución de Preguntas</h2>
+                <div class="overflow-x-auto bg-white rounded shadow">
+                    <table class="w-full text-sm text-center">
+                        <thead class="bg-gray-100 font-bold uppercase text-xs">
+                            <tr>
+                                <th class="p-3 text-left">Competencias</th>
+                                <th class="p-3">Comp. Biológico</th>
+                                <th class="p-3">Comp. Físico</th>
+                                <th class="p-3">Comp. Químico</th>
+                                <th class="p-3">CTS</th>
+                                <th class="p-3 bg-gec-dark text-white">Total</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr class="border-b"><td class="p-3 text-left font-medium">Uso comprensivo</td><td>9 %</td><td>9 %</td><td>9 %</td><td>3 %</td><td class="font-bold">30 %</td></tr>
+                            <tr class="border-b"><td class="p-3 text-left font-medium">Explicación de fenómenos</td><td>9 %</td><td>9 %</td><td>9 %</td><td>3 %</td><td class="font-bold">30 %</td></tr>
+                            <tr class="border-b"><td class="p-3 text-left font-medium">Indagación</td><td>12 %</td><td>12 %</td><td>12 %</td><td>4 %</td><td class="font-bold">40 %</td></tr>
+                            <tr class="bg-gray-50 font-bold"><td class="p-3 text-left">Total</td><td>30 %</td><td>30 %</td><td>30 %</td><td>10 %</td><td>100 %</td></tr>
+                        </tbody>
+                    </table>
+                </div>
+            </section>
+
+            <!-- FOOTER -->
+            <footer class="mt-12 border-t pt-8 text-center text-gray-500 text-xs pb-12">
+                <p>Solución desarrollada por Mr-Galvis Director de pedagogía. Grupo Edúcate Colombia.</p>
+            </footer>
+
+        </div>
+    </main>
+</body>
+</html>

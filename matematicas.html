@@ -1,0 +1,301 @@
+<!DOCTYPE html>
+<html lang="es" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Matemáticas - Saber 11.º | GEC</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@400;500;600;700&family=Roboto:wght@300;400;500;700&display=swap" rel="stylesheet">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        gec: { dark: '#112E45', turquesa: '#54BBAB', naranja: '#F39325', rojo: '#D94D15', gris: '#E5E7EB', morado: '#7C3AED' }
+                    },
+                    fontFamily: { barlow: ['"Barlow Condensed"', 'sans-serif'], roboto: ['"Roboto"', 'sans-serif'] }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="bg-gray-50 font-roboto text-gray-800 antialiased h-screen flex overflow-hidden">
+
+    <!-- SIDEBAR (MENÚ) -->
+    <aside class="bg-gec-dark text-white w-72 flex-shrink-0 hidden md:flex flex-col shadow-2xl overflow-y-auto">
+        <div class="p-6 bg-black bg-opacity-20 sticky top-0 z-10">
+            <div class="flex items-center gap-3">
+                <div class="w-10 h-10 border-2 border-white flex items-center justify-center font-barlow font-bold text-2xl">G</div>
+                <div><span class="font-barlow font-bold text-lg block leading-none">GRUPO EDÚCATE</span><span class="font-barlow text-sm text-gec-turquesa">COLOMBIA</span></div>
+            </div>
+        </div>
+        <nav class="flex-1 py-4">
+            <a href="index.html" class="block px-6 py-3 hover:bg-gray-800 font-barlow text-lg text-gray-300">GENERALIDADES</a>
+            <a href="matematicas.html" class="block px-6 py-3 bg-gec-turquesa text-gec-dark font-barlow font-bold text-lg border-r-4 border-gec-naranja">MATEMÁTICAS</a>
+            <a href="lectura.html" class="block px-6 py-3 hover:bg-gray-800 font-barlow text-lg text-gray-300">LECTURA CRÍTICA</a>
+            <a href="sociales.html" class="block px-6 py-3 hover:bg-gray-800 font-barlow text-lg text-gray-300">SOCIALES Y C.</a>
+            <a href="naturales.html" class="block px-6 py-3 hover:bg-gray-800 font-barlow text-lg text-gray-300">CIENCIAS NATURALES</a>
+            <a href="ingles.html" class="block px-6 py-3 hover:bg-gray-800 font-barlow text-lg text-gray-300">INGLÉS</a>
+            <a href="cuestionarios.html" class="block px-6 py-3 hover:bg-gray-800 font-barlow text-lg text-gray-300">CUESTIONARIOS AUX.</a>
+        </nav>
+    </aside>
+
+    <!-- CONTENIDO -->
+    <main class="flex-1 flex flex-col h-full overflow-y-auto relative bg-white">
+        <!-- Banner Móvil -->
+        <header class="md:hidden bg-gec-dark text-white p-4 flex justify-between items-center shadow sticky top-0 z-20">
+            <span class="font-barlow font-bold text-xl">MATEMÁTICAS | GEC</span>
+            <a href="index.html" class="text-sm underline">Volver al Inicio</a>
+        </header>
+
+        <div class="max-w-5xl mx-auto p-6 md:p-12 space-y-12 w-full">
+
+            <!-- INTRODUCCIÓN -->
+            <section>
+                <div class="flex items-center gap-3 mb-2">
+                    <span class="text-4xl">📐</span>
+                    <h1 class="font-barlow font-bold text-5xl text-gec-dark uppercase">Matemáticas</h1>
+                </div>
+                <p class="text-lg text-gray-600 border-l-4 border-gec-turquesa pl-4">
+                    Esta prueba evalúa las competencias de los evaluados para enfrentar situaciones que pueden resolverse con el uso de herramientas matemáticas. Se basa en los Estándares Básicos de Competencias del MEN.
+                </p>
+            </section>
+
+            <!-- 1. COMPETENCIAS, AFIRMACIONES Y EVIDENCIAS (Tablas 14, 15, 16) -->
+            <section class="space-y-8">
+                <h2 class="font-barlow font-bold text-3xl text-gec-dark uppercase border-b pb-2">1. Competencias, Afirmaciones y Evidencias</h2>
+
+                <!-- Competencia 1 -->
+                <div class="bg-white rounded-lg shadow-lg border border-gray-200 overflow-hidden">
+                    <div class="bg-gec-dark text-white p-4">
+                        <h3 class="font-barlow font-bold text-xl uppercase">A. Interpretación y Representación</h3>
+                        <p class="text-sm opacity-80">Comprender y transformar la información cuantitativa y esquemática.</p>
+                    </div>
+                    <div class="p-0">
+                        <!-- Tabla 14 -->
+                        <table class="w-full text-sm">
+                            <thead class="bg-gray-100 text-gec-dark font-bold uppercase">
+                                <tr>
+                                    <th class="p-4 text-left w-1/3 border-r">Afirmación</th>
+                                    <th class="p-4 text-left w-2/3">Evidencias</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr class="border-t">
+                                    <td class="p-4 border-r align-top font-medium">
+                                        1. Comprende y transforma la información cuantitativa y esquemática presentada en distintos formatos.
+                                    </td>
+                                    <td class="p-4 align-top">
+                                        <ul class="list-disc pl-5 space-y-2">
+                                            <li><strong>1.1</strong> Da cuenta de las características básicas de la información presentada en diferentes formatos, como series, gráficas, tablas y esquemas.</li>
+                                            <li><strong>1.2</strong> Transforma la representación de una o más piezas de información.</li>
+                                        </ul>
+                                    </td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+
+                <!-- Competencia 2 -->
+                <div class="bg-white rounded-lg shadow-lg border border-gray-200 overflow-hidden">
+                    <div class="bg-gec-dark text-white p-4">
+                        <h3 class="font-barlow font-bold text-xl uppercase">B. Formulación y Ejecución</h3>
+                        <p class="text-sm opacity-80">Plantear y diseñar estrategias para solucionar problemas.</p>
+                    </div>
+                    <div class="p-0">
+                        <!-- Tabla 15 -->
+                        <table class="w-full text-sm">
+                            <thead class="bg-gray-100 text-gec-dark font-bold uppercase">
+                                <tr>
+                                    <th class="p-4 text-left w-1/3 border-r">Afirmación</th>
+                                    <th class="p-4 text-left w-2/3">Evidencias</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr class="border-t">
+                                    <td class="p-4 border-r align-top font-medium">
+                                        2. Frente a un problema que involucre información cuantitativa, plantea e implementa estrategias que lleven a soluciones adecuadas.
+                                    </td>
+                                    <td class="p-4 align-top">
+                                        <ul class="list-disc pl-5 space-y-2">
+                                            <li><strong>2.1</strong> Diseña planes para la solución de problemas que involucran información cuantitativa o esquemática.</li>
+                                            <li><strong>2.2</strong> Ejecuta un plan de solución para un problema que involucra información cuantitativa o esquemática.</li>
+                                            <li><strong>2.3</strong> Resuelve un problema que involucra información cuantitativa o esquemática.</li>
+                                        </ul>
+                                    </td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+
+                <!-- Competencia 3 -->
+                <div class="bg-white rounded-lg shadow-lg border border-gray-200 overflow-hidden">
+                    <div class="bg-gec-dark text-white p-4">
+                        <h3 class="font-barlow font-bold text-xl uppercase">C. Argumentación</h3>
+                        <p class="text-sm opacity-80">Validar o refutar conclusiones, estrategias y soluciones.</p>
+                    </div>
+                    <div class="p-0">
+                        <!-- Tabla 16 -->
+                        <table class="w-full text-sm">
+                            <thead class="bg-gray-100 text-gec-dark font-bold uppercase">
+                                <tr>
+                                    <th class="p-4 text-left w-1/3 border-r">Afirmación</th>
+                                    <th class="p-4 text-left w-2/3">Evidencias</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr class="border-t">
+                                    <td class="p-4 border-r align-top font-medium">
+                                        3. Valida procedimientos y estrategias matemáticas utilizadas para dar solución a problemas.
+                                    </td>
+                                    <td class="p-4 align-top">
+                                        <ul class="list-disc pl-5 space-y-2">
+                                            <li><strong>3.1</strong> Plantea afirmaciones que sustentan o refutan una interpretación dada a la información disponible en el marco de la solución de un problema.</li>
+                                            <li><strong>3.2</strong> Argumenta a favor o en contra de un procedimiento para resolver un problema a la luz de criterios presentados o establecidos.</li>
+                                            <li><strong>3.3</strong> Establece la validez o pertinencia de una solución propuesta a un problema dado.</li>
+                                        </ul>
+                                    </td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+            </section>
+
+            <!-- 2. SITUACIONES O CONTEXTOS (Pág 37) -->
+            <section>
+                <h2 class="font-barlow font-bold text-3xl text-gec-dark uppercase mb-6 border-b pb-2">2. Situaciones o Contextos</h2>
+                <div class="grid md:grid-cols-2 gap-6">
+                    
+                    <div class="bg-gray-50 p-6 rounded-lg border-l-4 border-gec-naranja">
+                        <h4 class="font-barlow font-bold text-xl mb-2 text-gec-dark">a. Familiares o personales</h4>
+                        <p class="text-sm text-justify">Involucran situaciones cotidianas del entorno familiar o personal. Incluyen cuestiones como finanzas personales, gestión del hogar, transporte, salud y recreación.</p>
+                    </div>
+
+                    <div class="bg-gray-50 p-6 rounded-lg border-l-4 border-gec-naranja">
+                        <h4 class="font-barlow font-bold text-xl mb-2 text-gec-dark">b. Laborales u ocupacionales</h4>
+                        <p class="text-sm text-justify">Involucran tareas que se desarrollan en el trabajo, siempre y cuando no requieran conocimientos o habilidades técnicas propias de una ocupación específica.</p>
+                    </div>
+
+                    <div class="bg-gray-50 p-6 rounded-lg border-l-4 border-gec-naranja">
+                        <h4 class="font-barlow font-bold text-xl mb-2 text-gec-dark">c. Comunitarios o sociales</h4>
+                        <p class="text-sm text-justify">Involucran lo relacionado con la interacción social de los ciudadanos y aquello que es propio de la sociedad en su conjunto. Incluyen cuestiones como política, economía, convivencia y cuidado del medioambiente.</p>
+                    </div>
+
+                    <div class="bg-gray-50 p-6 rounded-lg border-l-4 border-gec-naranja">
+                        <h4 class="font-barlow font-bold text-xl mb-2 text-gec-dark">d. Matemáticos o científicos</h4>
+                        <p class="text-sm text-justify">Involucran lo relacionado con situaciones abstractas, propias de las matemáticas o de las ciencias, que no están inmersas en un contexto de la vida cotidiana. Estos escenarios se relacionan con los contenidos no genéricos.</p>
+                    </div>
+                </div>
+            </section>
+
+            <!-- 3. CONTENIDOS CURRICULARES (Pág 34-36) -->
+            <section>
+                <h2 class="font-barlow font-bold text-3xl text-gec-dark uppercase mb-6 border-b pb-2">3. Contenidos Curriculares</h2>
+                
+                <div class="grid md:grid-cols-3 gap-6">
+                    <!-- Estadística -->
+                    <div class="border rounded-lg p-5 hover:shadow-lg transition">
+                        <h3 class="font-barlow font-bold text-xl text-center text-gec-turquesa uppercase mb-4">Estadística</h3>
+                        <div class="mb-4">
+                            <strong class="text-xs uppercase bg-gray-200 px-2 py-1 rounded">Genéricos</strong>
+                            <ul class="text-xs list-disc pl-4 mt-2 space-y-1">
+                                <li>Tipos de representación de datos (tablas y gráficas).</li>
+                                <li>Intersección, unión y contenencia de conjuntos.</li>
+                                <li>Promedio y rango estadístico.</li>
+                                <li>Conteos simples (suma y multiplicación).</li>
+                                <li>Noción de población, muestra e inferencia.</li>
+                            </ul>
+                        </div>
+                        <div>
+                            <strong class="text-xs uppercase bg-gray-200 px-2 py-1 rounded">No Genéricos</strong>
+                            <ul class="text-xs list-disc pl-4 mt-2 space-y-1">
+                                <li>Estimación del error.</li>
+                                <li>Varianza, percentiles, mediana y correlación.</li>
+                                <li>Combinaciones y permutaciones.</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <!-- Geometría -->
+                    <div class="border rounded-lg p-5 hover:shadow-lg transition">
+                        <h3 class="font-barlow font-bold text-xl text-center text-gec-turquesa uppercase mb-4">Geometría</h3>
+                        <div class="mb-4">
+                            <strong class="text-xs uppercase bg-gray-200 px-2 py-1 rounded">Genéricos</strong>
+                            <ul class="text-xs list-disc pl-4 mt-2 space-y-1">
+                                <li>Triángulos, círculos, paralelogramos, esferas, cilindros.</li>
+                                <li>Relaciones de paralelismo y ortogonalidad.</li>
+                                <li>Desigualdad triangular.</li>
+                                <li>Sistemas de coordenadas cartesianas.</li>
+                            </ul>
+                        </div>
+                        <div>
+                            <strong class="text-xs uppercase bg-gray-200 px-2 py-1 rounded">No Genéricos</strong>
+                            <ul class="text-xs list-disc pl-4 mt-2 space-y-1">
+                                <li>Sólidos y figuras geométricas (pirámides, polígonos >4 lados).</li>
+                                <li>Relaciones de congruencia y semejanza.</li>
+                                <li>Teoremas clásicos (Pitágoras, Tales).</li>
+                                <li>Coordenadas polares y 3D.</li>
+                                <li>Transformaciones (translación, rotación, homotecia).</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <!-- Álgebra -->
+                    <div class="border rounded-lg p-5 hover:shadow-lg transition">
+                        <h3 class="font-barlow font-bold text-xl text-center text-gec-turquesa uppercase mb-4">Álgebra y Cálculo</h3>
+                        <div class="mb-4">
+                            <strong class="text-xs uppercase bg-gray-200 px-2 py-1 rounded">Genéricos</strong>
+                            <ul class="text-xs list-disc pl-4 mt-2 space-y-1">
+                                <li>Números racionales (fracciones, decimales, %).</li>
+                                <li>Operaciones básicas (incluida notación científica).</li>
+                                <li>Relaciones lineales y afines, razones de cambio (tasas, velocidad).</li>
+                            </ul>
+                        </div>
+                        <div>
+                            <strong class="text-xs uppercase bg-gray-200 px-2 py-1 rounded">No Genéricos</strong>
+                            <ul class="text-xs list-disc pl-4 mt-2 space-y-1">
+                                <li>Expresiones algebraicas.</li>
+                                <li>Representación gráfica/algebraica de funciones (racionales, trigonométricas, polinomiales, exponenciales, logarítmicas).</li>
+                                <li>Sucesiones y sus límites.</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="bg-yellow-50 border-l-4 border-yellow-400 p-4 mt-6 text-sm">
+                    <strong>¡Tenga en cuenta!</strong> El uso de expresiones algebraicas siempre se considera <em>no genérico</em>. Aunque es una herramienta fundamental, su uso no es indispensable para enfrentar la mayoría de problemas matemáticos cotidianos.
+                </div>
+            </section>
+
+            <!-- 4. DISTRIBUCIÓN DE PREGUNTAS (Tabla 17) -->
+            <section class="pb-8">
+                <h2 class="font-barlow font-bold text-3xl text-gec-dark uppercase mb-6 border-b pb-2">4. Distribución de Preguntas</h2>
+                <div class="bg-white rounded shadow max-w-lg">
+                    <table class="w-full text-sm">
+                        <thead class="bg-gray-100 font-bold uppercase">
+                            <tr>
+                                <th class="p-3 text-left">Competencia</th>
+                                <th class="p-3 text-right">Porcentaje</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr class="border-b"><td class="p-3">Interpretación y representación</td><td class="p-3 text-right font-bold text-gec-turquesa">34 %</td></tr>
+                            <tr class="border-b"><td class="p-3">Formulación y ejecución</td><td class="p-3 text-right font-bold text-gec-turquesa">43 %</td></tr>
+                            <tr><td class="p-3">Argumentación</td><td class="p-3 text-right font-bold text-gec-turquesa">23 %</td></tr>
+                        </tbody>
+                    </table>
+                </div>
+            </section>
+
+            <!-- FOOTER -->
+            <footer class="mt-12 border-t pt-8 text-center text-gray-500 text-xs pb-12">
+                <p>Solución desarrollada por Mr-Galvis Director de pedagogía. Grupo Edúcate Colombia.</p>
+            </footer>
+
+        </div>
+    </main>
+</body>
+</html>

@@ -1,0 +1,311 @@
+<!DOCTYPE html>
+<html lang="es" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cuestionarios Auxiliares - Saber 11.º | GEC</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@400;500;600;700&family=Roboto:wght@300;400;500;700&display=swap" rel="stylesheet">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        gec: { dark: '#112E45', turquesa: '#54BBAB', naranja: '#F39325', rojo: '#D94D15', gris: '#E5E7EB' }
+                    },
+                    fontFamily: { barlow: ['"Barlow Condensed"', 'sans-serif'], roboto: ['"Roboto"', 'sans-serif'] }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="bg-gray-50 font-roboto text-gray-800 antialiased h-screen flex overflow-hidden">
+
+    <!-- SIDEBAR -->
+    <aside class="bg-gec-dark text-white w-72 flex-shrink-0 hidden md:flex flex-col shadow-2xl overflow-y-auto">
+        <div class="p-6 bg-black bg-opacity-20 sticky top-0 z-10">
+            <div class="flex items-center gap-3">
+                <div class="w-10 h-10 border-2 border-white flex items-center justify-center font-barlow font-bold text-2xl">G</div>
+                <div><span class="font-barlow font-bold text-lg block leading-none">GRUPO EDÚCATE</span><span class="font-barlow text-sm text-gec-turquesa">COLOMBIA</span></div>
+            </div>
+        </div>
+        <nav class="flex-1 py-4">
+            <a href="index.html" class="block px-6 py-3 hover:bg-gray-800 font-barlow text-lg text-gray-300">GENERALIDADES</a>
+            <a href="matematicas.html" class="block px-6 py-3 hover:bg-gray-800 font-barlow text-lg text-gray-300">MATEMÁTICAS</a>
+            <a href="lectura.html" class="block px-6 py-3 hover:bg-gray-800 font-barlow text-lg text-gray-300">LECTURA CRÍTICA</a>
+            <a href="sociales.html" class="block px-6 py-3 hover:bg-gray-800 font-barlow text-lg text-gray-300">SOCIALES Y C.</a>
+            <a href="naturales.html" class="block px-6 py-3 hover:bg-gray-800 font-barlow text-lg text-gray-300">CIENCIAS NATURALES</a>
+            <a href="ingles.html" class="block px-6 py-3 hover:bg-gray-800 font-barlow text-lg text-gray-300">INGLÉS</a>
+            <a href="cuestionarios.html" class="block px-6 py-3 bg-gec-turquesa text-gec-dark font-barlow font-bold text-lg border-r-4 border-gec-naranja">CUESTIONARIOS AUX.</a>
+        </nav>
+    </aside>
+
+    <!-- CONTENIDO -->
+    <main class="flex-1 flex flex-col h-full overflow-y-auto relative bg-white">
+        <!-- Banner Móvil -->
+        <header class="md:hidden bg-gec-dark text-white p-4 flex justify-between items-center shadow sticky top-0 z-20">
+            <span class="font-barlow font-bold text-xl">CUESTIONARIOS | GEC</span>
+            <a href="index.html" class="text-sm underline">Volver</a>
+        </header>
+
+        <div class="max-w-5xl mx-auto p-6 md:p-12 space-y-16 w-full">
+
+            <!-- INTRODUCCIÓN -->
+            <section>
+                <div class="flex items-center gap-3 mb-2">
+                    <span class="text-4xl">📋</span>
+                    <h1 class="font-barlow font-bold text-5xl text-gec-dark uppercase">Cuestionarios Auxiliares</h1>
+                </div>
+                <p class="text-lg text-gray-600 border-l-4 border-gec-naranja pl-4">
+                    Además de las cinco pruebas, los estudiantes responden cuestionarios que recolectan información contextual. <strong>Importante:</strong> Las respuestas NO afectan el puntaje del examen.
+                </p>
+            </section>
+
+            <!-- 1. CUESTIONARIO SOCIOECONÓMICO (Diagrama SVG) -->
+            <section>
+                <h2 class="font-barlow font-bold text-3xl text-gec-dark uppercase border-b pb-2 mb-8">1. Cuestionario Socioeconómico</h2>
+                <p class="mb-8 text-gray-600">Este cuestionario, compuesto por 24 preguntas, indaga por los siguientes aspectos para establecer el índice de nivel socioeconómico:</p>
+                
+                <!-- DIAGRAMA SVG (Réplica visual Pág 67) -->
+                <div class="w-full overflow-x-auto flex justify-center bg-white p-4 rounded shadow-lg border border-gray-100">
+                    <svg width="800" height="400" viewBox="0 0 800 400" xmlns="http://www.w3.org/2000/svg">
+                        <!-- Línea Conectora Ondulada -->
+                        <path d="M100 200 C 200 100, 300 300, 400 200 S 600 100, 700 200" stroke="#E5E7EB" stroke-width="4" fill="none"/>
+                        
+                        <!-- Nodo 1: Educación -->
+                        <g transform="translate(100, 200)">
+                            <circle cx="0" cy="0" r="10" fill="#D94D15"/>
+                            <line x1="0" y1="-10" x2="0" y2="-50" stroke="#D94D15" stroke-width="2"/>
+                            <circle cx="0" cy="-50" r="30" fill="white" stroke="#D94D15" stroke-width="2"/>
+                            <!-- Icono Educacion -->
+                            <path d="M-15 -45 L0 -60 L15 -45 L0 -30 Z" fill="#D94D15"/> 
+                            <text x="0" y="50" text-anchor="middle" font-family="sans-serif" font-size="12" font-weight="bold" fill="#112E45">Nivel educación</text>
+                            <text x="0" y="65" text-anchor="middle" font-family="sans-serif" font-size="11" fill="#666">y ocupación padres</text>
+                        </g>
+
+                        <!-- Nodo 2: Estrato -->
+                        <g transform="translate(200, 150)">
+                            <circle cx="0" cy="0" r="10" fill="#D94D15"/>
+                            <line x1="0" y1="10" x2="0" y2="50" stroke="#D94D15" stroke-width="2"/>
+                            <circle cx="0" cy="50" r="30" fill="white" stroke="#D94D15" stroke-width="2"/>
+                            <text x="0" y="-20" text-anchor="middle" font-family="sans-serif" font-size="12" font-weight="bold" fill="#112E45">Estrato</text>
+                            <text x="0" y="-8" text-anchor="middle" font-family="sans-serif" font-size="11" fill="#666">socioeconómico</text>
+                        </g>
+
+                        <!-- Nodo 3: Posesiones -->
+                        <g transform="translate(300, 250)">
+                            <circle cx="0" cy="0" r="10" fill="#F39325"/>
+                            <line x1="0" y1="-10" x2="0" y2="-50" stroke="#F39325" stroke-width="2"/>
+                            <circle cx="0" cy="-50" r="30" fill="white" stroke="#F39325" stroke-width="2"/>
+                            <text x="0" y="50" text-anchor="middle" font-family="sans-serif" font-size="12" font-weight="bold" fill="#112E45">Posesiones</text>
+                            <text x="0" y="65" text-anchor="middle" font-family="sans-serif" font-size="11" fill="#666">Hogar, auto, PC</text>
+                        </g>
+
+                        <!-- Nodo 4: Libros -->
+                        <g transform="translate(400, 200)">
+                            <circle cx="0" cy="0" r="10" fill="#54BBAB"/>
+                            <line x1="0" y1="10" x2="0" y2="50" stroke="#54BBAB" stroke-width="2"/>
+                            <circle cx="0" cy="50" r="30" fill="white" stroke="#54BBAB" stroke-width="2"/>
+                            <text x="0" y="-25" text-anchor="middle" font-family="sans-serif" font-size="12" font-weight="bold" fill="#112E45">Libros e</text>
+                            <text x="0" y="-12" text-anchor="middle" font-family="sans-serif" font-size="12" font-weight="bold" fill="#112E45">Internet</text>
+                        </g>
+
+                         <!-- Nodo 5: Alimentos -->
+                         <g transform="translate(500, 150)">
+                            <circle cx="0" cy="0" r="10" fill="#54BBAB"/>
+                            <line x1="0" y1="-10" x2="0" y2="-50" stroke="#54BBAB" stroke-width="2"/>
+                            <circle cx="0" cy="-50" r="30" fill="white" stroke="#54BBAB" stroke-width="2"/>
+                            <text x="0" y="50" text-anchor="middle" font-family="sans-serif" font-size="12" font-weight="bold" fill="#112E45">Alimentos y</text>
+                            <text x="0" y="65" text-anchor="middle" font-family="sans-serif" font-size="11" fill="#666">Hacinamiento</text>
+                        </g>
+
+                        <!-- Nodo 6: Trabajo -->
+                        <g transform="translate(600, 250)">
+                            <circle cx="0" cy="0" r="10" fill="#112E45"/>
+                            <line x1="0" y1="-10" x2="0" y2="-50" stroke="#112E45" stroke-width="2"/>
+                            <circle cx="0" cy="-50" r="30" fill="white" stroke="#112E45" stroke-width="2"/>
+                            <text x="0" y="50" text-anchor="middle" font-family="sans-serif" font-size="12" font-weight="bold" fill="#112E45">Trabajo</text>
+                            <text x="0" y="65" text-anchor="middle" font-family="sans-serif" font-size="11" fill="#666">del estudiante</text>
+                        </g>
+
+                         <!-- Nodo 7: Percepción -->
+                         <g transform="translate(700, 200)">
+                            <circle cx="0" cy="0" r="10" fill="#E5E7EB"/>
+                            <line x1="0" y1="10" x2="0" y2="50" stroke="#9CA3AF" stroke-width="2"/>
+                            <circle cx="0" cy="50" r="30" fill="white" stroke="#9CA3AF" stroke-width="2"/>
+                            <text x="0" y="-25" text-anchor="middle" font-family="sans-serif" font-size="12" font-weight="bold" fill="#112E45">Percepción</text>
+                            <text x="0" y="-10" text-anchor="middle" font-family="sans-serif" font-size="11" fill="#666">económica</text>
+                        </g>
+                    </svg>
+                </div>
+            </section>
+
+            <!-- 2. CLIMA ESCOLAR (Tablas 33-36 Exactas) -->
+            <section class="space-y-12">
+                <h2 class="font-barlow font-bold text-3xl text-gec-dark uppercase border-b pb-2">2. Cuestionario de Clima Escolar</h2>
+                
+                <!-- Tabla 33: Ansiedad -->
+                <div class="bg-white rounded-lg shadow-lg border border-gray-200 overflow-hidden">
+                    <div class="bg-gec-dark text-white p-4">
+                        <h3 class="font-barlow font-bold text-xl uppercase">A. Ansiedad Escolar (Tabla 33)</h3>
+                        <p class="text-sm opacity-80">Ansiedad o nerviosismo que experimentan los estudiantes en el entorno educativo.</p>
+                    </div>
+                    <div class="overflow-x-auto">
+                        <table class="w-full text-sm">
+                            <thead class="bg-gray-100 text-gec-dark font-bold uppercase">
+                                <tr>
+                                    <th class="p-4 text-left w-1/3 border-r">Afirmaciones</th>
+                                    <th class="p-4 text-left w-2/3">Evidencias</th>
+                                </tr>
+                            </thead>
+                            <tbody class="divide-y divide-gray-200">
+                                <tr>
+                                    <td class="p-4 border-r align-top font-medium">El/la estudiante evalúa elementos del entorno escolar como desencadenantes de sensaciones incómodas, pensamientos que le generan preocupaciones o sentimientos de tensión, aprensión y nerviosismo.</td>
+                                    <td class="p-4 align-top">
+                                        <ul class="list-disc pl-5 space-y-2">
+                                            <li>El/la estudiante experimenta reacciones afectivas desagradables cuando interactúa con pares, docentes y madres, padres y cuidadores.</li>
+                                            <li>El/la estudiante experimenta estados afectivos negativos (incluyendo la sensación de no-control) de manera frecuente en la escuela.</li>
+                                        </ul>
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td class="p-4 border-r align-top font-medium">El/la estudiante evalúa elementos de las actividades académicas y las interacciones de aula como generadores de tensión, aprensión y nerviosismo, pensamientos molestos y preocupaciones, junto con cambios fisiológicos.</td>
+                                    <td class="p-4 align-top">
+                                        <ul class="list-disc pl-5 space-y-2">
+                                            <li>El/la estudiante experimenta reacciones afectivas negativas cuando participa en actividades académicas específicas (por ejemplo, hacer o responder preguntas, trabajar colaborativamente, comunicar una idea, etc.).</li>
+                                            <li>El/la estudiante experimenta estados afectivos negativos asociados a sus expectativas y las de otros sobre su desempeño escolar en general.</li>
+                                        </ul>
+                                    </td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+
+                <!-- Tabla 34: Riesgo -->
+                <div class="bg-white rounded-lg shadow-lg border border-gray-200 overflow-hidden">
+                    <div class="bg-gec-dark text-white p-4">
+                        <h3 class="font-barlow font-bold text-xl uppercase">B. Riesgo Escolar (Tabla 34)</h3>
+                        <p class="text-sm opacity-80">Probabilidad de eventos negativos que afecten el bienestar o proceso educativo.</p>
+                    </div>
+                    <div class="overflow-x-auto">
+                        <table class="w-full text-sm">
+                            <thead class="bg-gray-100 text-gec-dark font-bold uppercase">
+                                <tr>
+                                    <th class="p-4 text-left w-1/3 border-r">Afirmaciones</th>
+                                    <th class="p-4 text-left w-2/3">Evidencias</th>
+                                </tr>
+                            </thead>
+                            <tbody class="divide-y divide-gray-200">
+                                <tr>
+                                    <td class="p-4 border-r align-top font-medium">El/la estudiante reconoce las condiciones del contexto del establecimiento educativo que pueden afectar su vida cotidiana.</td>
+                                    <td class="p-4 align-top">
+                                        <ul class="list-disc pl-5 space-y-2">
+                                            <li>El/la estudiante reconoce condiciones de riesgo social en el entorno próximo al contexto escolar.</li>
+                                            <li>El/la estudiante reconoce condiciones de riesgo económico en el contexto escolar.</li>
+                                            <li>El/la estudiante percibe que hay condiciones que pueden afectar directamente su interacción escolar o disfrute de los espacios.</li>
+                                        </ul>
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td class="p-4 border-r align-top font-medium">El/la estudiante está expuesto a condiciones que pueden interrumpir las actividades académicas.</td>
+                                    <td class="p-4 align-top">
+                                        <ul class="list-disc pl-5 space-y-2">
+                                            <li>El entorno de la institución educativa del estudiante tiene factores que pueden llegar a interrumpir las actividades académicas.</li>
+                                            <li>El aula donde el/la estudiante recibe las actividades académicas presenta situaciones que afectarían su aprendizaje.</li>
+                                        </ul>
+                                    </td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+
+                <!-- Tabla 35: Protección Individual -->
+                <div class="bg-white rounded-lg shadow-lg border border-gray-200 overflow-hidden">
+                    <div class="bg-gec-dark text-white p-4">
+                        <h3 class="font-barlow font-bold text-xl uppercase">C. Protección Individual (Tabla 35)</h3>
+                        <p class="text-sm opacity-80">Recursos con los que cuenta el estudiante para afrontar situaciones desafiantes.</p>
+                    </div>
+                    <div class="overflow-x-auto">
+                        <table class="w-full text-sm">
+                            <thead class="bg-gray-100 text-gec-dark font-bold uppercase">
+                                <tr>
+                                    <th class="p-4 text-left w-1/3 border-r">Afirmaciones</th>
+                                    <th class="p-4 text-left w-2/3">Evidencias</th>
+                                </tr>
+                            </thead>
+                            <tbody class="divide-y divide-gray-200">
+                                <tr>
+                                    <td class="p-4 border-r align-top font-medium">El/la estudiante recibe apoyo directo de otras personas para afrontar las situaciones desafiantes que se presentan en el entorno escolar.</td>
+                                    <td class="p-4 align-top">
+                                        <ul class="list-disc pl-5 space-y-2">
+                                            <li>El/la estudiante reconoce los recursos de apoyo brindados por su madre, padre o cuidador que le permiten participar y convivir en el entorno escolar.</li>
+                                            <li>El/la estudiante reconoce los recursos de apoyo brindados por su profesor que le permiten participar y convivir en el entorno escolar.</li>
+                                            <li>El/la estudiante reconoce los recursos de apoyo brindados por sus amigos que le permiten participar y convivir en el entorno escolar.</li>
+                                        </ul>
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td class="p-4 border-r align-top font-medium">El/la estudiante cuenta con apoyo directo de otras personas para desarrollar su actividad escolar.</td>
+                                    <td class="p-4 align-top">
+                                        <ul class="list-disc pl-5 space-y-2">
+                                            <li>El/la estudiante reconoce a su familia como una fuente de apoyo para enfrentar las situaciones académicas.</li>
+                                            <li>El/la estudiante reconoce los recursos que los profesores ponen a su disposición para apoyarlo en su vida académica.</li>
+                                            <li>El/la estudiante reconoce los recursos que sus amigos pone a su disposición para apoyarlo en su vida académica.</li>
+                                        </ul>
+                                    </td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+
+                <!-- Tabla 36: Protección Institucional -->
+                <div class="bg-white rounded-lg shadow-lg border border-gray-200 overflow-hidden">
+                    <div class="bg-gec-dark text-white p-4">
+                        <h3 class="font-barlow font-bold text-xl uppercase">D. Protección Institucional (Tabla 36)</h3>
+                        <p class="text-sm opacity-80">Acciones y normas de la institución para asegurar seguridad y bienestar.</p>
+                    </div>
+                    <div class="overflow-x-auto">
+                        <table class="w-full text-sm">
+                            <thead class="bg-gray-100 text-gec-dark font-bold uppercase">
+                                <tr>
+                                    <th class="p-4 text-left w-1/3 border-r">Afirmaciones</th>
+                                    <th class="p-4 text-left w-2/3">Evidencias</th>
+                                </tr>
+                            </thead>
+                            <tbody class="divide-y divide-gray-200">
+                                <tr>
+                                    <td class="p-4 border-r align-top font-medium">El/la estudiante tiene una percepción positiva sobre el funcionamiento y cumplimiento de las normas de la escuela que le permiten confiar en que la institución busca mantener la armonía y el bienestar de los estudiantes en el entorno escolar.</td>
+                                    <td class="p-4 align-top">
+                                        <ul class="list-disc pl-5 space-y-2">
+                                            <li>El/la estudiante tiene una percepción positiva sobre el funcionamiento y cumplimiento de las normas de la escuela.</li>
+                                            <li>El/la estudiante confía en que la institución mantiene un funcionamiento adecuado buscando el bienestar de los estudiantes.</li>
+                                        </ul>
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td class="p-4 border-r align-top font-medium">El/la estudiante reconoce los servicios, estrategias, o sistemas que la institución tiene para garantizar que los estudiantes tengan las mismas oportunidades de aprendizaje, y puedan desarrollar todo su potencial académico.</td>
+                                    <td class="p-4 align-top">
+                                        <ul class="list-disc pl-5 space-y-2">
+                                            <li>El/la estudiante conoce las actividades o servicios que ofrece la institución para fortalecer su desarrollo dentro de la actividad académica.</li>
+                                            <li>El/la estudiante tiene una percepción positiva sobre el funcionamiento de los sistemas, actividades o estrategias que orientan la actividad académica.</li>
+                                        </ul>
+                                    </td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+            </section>
+
+            <!-- FOOTER -->
+            <footer class="mt-12 border-t pt-8 text-center text-gray-500 text-xs pb-12">
+                <p>Solución desarrollada por Mr-Galvis Director de pedagogía. Grupo Edúcate Colombia.</p>
+            </footer>
+
+        </div>
+    </main>
+</body>
+</html>
